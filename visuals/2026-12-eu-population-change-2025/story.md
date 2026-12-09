@@ -20,7 +20,7 @@ Deaths outnumbered births in 21 of the 27 member states. Ten of those countries 
 
 In Italy the two contributions almost cancelled out. There were 296,395 more deaths than births, and the migration balance including adjustment was positive by 295,759. The difference was a loss of 636 residents. In Estonia and Latvia, both components contributed to population decline.
 
-## How to read the chart
+## Sources and methodology
 
 When the bars point in opposite directions, subtract the shorter length from the longer one and keep the sign of the larger contribution. The right-hand column gives the result as a percentage of average annual population. Countries are ranked before rounding.
 
