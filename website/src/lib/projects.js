@@ -38,7 +38,7 @@ export async function getProjects(root = visuals, { includeDrafts = false } = {}
     if (!draft && (sections.length !== 2 || !sections[0].trim() || !sections[1].trim())) {
       throw new Error(`${folder.name}: story needs an introduction and a Sources and methodology section`);
     }
-    // Optional post-chart prose stays in story.md; existing stories retain their layout.
+    // Interpretation can follow the charts or introduce each chart in turn.
     const narrative = (sections[0] || '').split(/^## Interpretation\s*$/m);
     if (narrative.length > 2) throw new Error(`${folder.name}: duplicate Interpretation section`);
     const presentation = data.presentation || 'charts';
@@ -56,6 +56,21 @@ export async function getProjects(root = visuals, { includeDrafts = false } = {}
       chartNames.add(name);
       charts.push({ file, name, relative: chart.file.slice('plots/'.length), alt: chart.alt,
         country: chart.country || null, geo: chart.geo || null });
+    }
+    const interpretation = narrative[1] || '';
+    const chartSections = interpretation.split(/^<!-- chart: (plots\/[^\r\n]+) -->[ \t]*\r?$/m);
+    const hasChartSections = chartSections.length > 1;
+    if (hasChartSections) {
+      if (presentation !== 'charts' || chartSections[0].trim() || chartSections.length !== 1 + 2 * charts.length) {
+        throw new Error(`${folder.name}: chart sections must contain one section per listed chart`);
+      }
+      for (const [index, chart] of charts.entries()) {
+        const [file, prose] = chartSections.slice(1 + 2 * index, 3 + 2 * index);
+        if (file !== `plots/${chart.relative}` || !prose.trim()) {
+          throw new Error(`${folder.name}: chart sections must match the listed chart order and include prose`);
+        }
+        chart.sectionHtml = await marked.parse(prose);
+      }
     }
     const countryCharts = [];
     if (presentation === 'country-explorer') {
@@ -94,7 +109,7 @@ export async function getProjects(root = visuals, { includeDrafts = false } = {}
       countryCharts,
       xPostUrl,
       introductionHtml: await marked.parse(narrative[0] || ''),
-      interpretationHtml: narrative[1] ? await marked.parse(narrative[1]) : '',
+      interpretationHtml: !hasChartSections && interpretation ? await marked.parse(interpretation) : '',
       sourcesHtml: await marked.parse(sections[1] || ''),
     });
   }
