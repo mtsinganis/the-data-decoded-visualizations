@@ -1,0 +1,16 @@
+metric,reference,unit,source
+NYC shooting incidents,688,count,NYPD January 2026 year-end release
+NYC shooting victims,856,count,NYPD January 2026 year-end release
+NYC homicide victims,309,count,NYPD historical seven major felony offenses table
+Chicago homicide victims,427,count,Chicago OIG Public Safety Section 2025 Annual Report p. 27
+Chicago homicide victims,416,count,Preliminary CPD year-end figures
+NYC shooting suspects Black and Hispanic,97.9,percent,Circulating figure in project brief
+NYC shooting suspects Black,69.8,percent,Circulating figure in project brief
+NYC shooting suspects Hispanic,28.1,percent,Circulating figure in project brief
+NYC shooting suspects Black and Hispanic count,571,count,Circulating figure in project brief
+NYC shooting suspects known demographics,583,count,Circulating figure in project brief
+NYC shooting incidents with a listed suspect,64,percent,Circulating approximate figure in project brief
+NYC shooting victims Black and Hispanic,95.7,percent,Circulating figure in project brief
+Chicago leading homicide arrests Black and Hispanic,96,percent,Circulating approximate figure in project brief
+Chicago any-slot murder arrests Black and Hispanic,96,percent,Circulating approximate figure in project brief
+Chicago shooting victimizations,1847,count,Preliminary CPD year-end figures reported by ABC7 Chicago

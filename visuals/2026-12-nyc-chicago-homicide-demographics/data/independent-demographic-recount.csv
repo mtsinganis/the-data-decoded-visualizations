@@ -1,0 +1,31 @@
+city,series,group,recounted,processed
+New York City,Listed shooting suspects,Black,407,407
+New York City,Listed shooting suspects,Hispanic,164,164
+New York City,Listed shooting suspects,White,4,4
+New York City,Listed shooting suspects,Asian/Pacific Islander,8,8
+New York City,Listed shooting suspects,Other,0,0
+New York City,Listed shooting suspects,Unknown,0,0
+New York City,Shooting victims,Black,605,605
+New York City,Shooting victims,Hispanic,213,213
+New York City,Shooting victims,White,18,18
+New York City,Shooting victims,Asian/Pacific Islander,18,18
+New York City,Shooting victims,Other,1,1
+New York City,Shooting victims,Unknown,1,1
+Chicago,Leading homicide arrests (18+),Black,106,106
+Chicago,Leading homicide arrests (18+),Hispanic,38,38
+Chicago,Leading homicide arrests (18+),White,3,3
+Chicago,Leading homicide arrests (18+),Asian/Pacific Islander,1,1
+Chicago,Leading homicide arrests (18+),Other,0,0
+Chicago,Leading homicide arrests (18+),Unknown,0,0
+Chicago,Any listed homicide charge (18+),Black,107,107
+Chicago,Any listed homicide charge (18+),Hispanic,38,38
+Chicago,Any listed homicide charge (18+),White,3,3
+Chicago,Any listed homicide charge (18+),Asian/Pacific Islander,1,1
+Chicago,Any listed homicide charge (18+),Other,0,0
+Chicago,Any listed homicide charge (18+),Unknown,0,0
+Chicago,Shooting victims,Black,1376,1376
+Chicago,Shooting victims,Hispanic,399,399
+Chicago,Shooting victims,White,43,43
+Chicago,Shooting victims,Asian/Pacific Islander,14,14
+Chicago,Shooting victims,Other,2,2
+Chicago,Shooting victims,Unknown,28,28

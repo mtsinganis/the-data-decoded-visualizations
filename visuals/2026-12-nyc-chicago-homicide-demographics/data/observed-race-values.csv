@@ -1,0 +1,42 @@
+dataset,system,original,records,group,rationale
+"NYC historical arrests, all recorded 2025 categories",NYPD,AMERICAN INDIAN/ALASKAN NATIVE,987,Other,Indigenous category included in residual requested grouping
+"NYC historical arrests, all recorded 2025 categories",NYPD,ASIAN / PACIFIC ISLANDER,16261,Asian/Pacific Islander,Combined police category
+"NYC historical arrests, all recorded 2025 categories",NYPD,BLACK,134262,Black,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+"NYC historical arrests, all recorded 2025 categories",NYPD,BLACK HISPANIC,27764,Hispanic,Explicit Hispanic classification
+"NYC historical arrests, all recorded 2025 categories",NYPD,UNKNOWN,954,Unknown,Agency did not report a known category
+"NYC historical arrests, all recorded 2025 categories",NYPD,WHITE,29013,White,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+"NYC historical arrests, all recorded 2025 categories",NYPD,WHITE HISPANIC,69712,Hispanic,Explicit Hispanic classification
+NYC 2025 shooting suspects,NYPD,ASIAN / PACIFIC ISLANDER,8,Asian/Pacific Islander,Combined police category
+NYC 2025 shooting suspects,NYPD,BLACK,407,Black,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+NYC 2025 shooting suspects,NYPD,BLACK HISPANIC,53,Hispanic,Explicit Hispanic classification
+NYC 2025 shooting suspects,NYPD,WHITE,4,White,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+NYC 2025 shooting suspects,NYPD,WHITE HISPANIC,111,Hispanic,Explicit Hispanic classification
+NYC 2025 shooting victims,NYPD,AMERICAN INDIAN/ALASKAN NATIVE,1,Other,Indigenous category included in residual requested grouping
+NYC 2025 shooting victims,NYPD,ASIAN / PACIFIC ISLANDER,18,Asian/Pacific Islander,Combined police category
+NYC 2025 shooting victims,NYPD,BLACK,605,Black,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+NYC 2025 shooting victims,NYPD,BLACK HISPANIC,77,Hispanic,Explicit Hispanic classification
+NYC 2025 shooting victims,NYPD,UNKNOWN,1,Unknown,Agency did not report a known category
+NYC 2025 shooting victims,NYPD,WHITE,18,White,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+NYC 2025 shooting victims,NYPD,WHITE HISPANIC,136,Hispanic,Explicit Hispanic classification
+"NYC 2025 supplementary homicide victims, race field",NYPD,AMERICAN INDIAN/ALASKAN NATIVE,1,Other,Indigenous category included in residual requested grouping
+"NYC 2025 supplementary homicide victims, race field",NYPD,ASIAN / PACIFIC ISLANDER,11,Asian/Pacific Islander,Combined police category
+"NYC 2025 supplementary homicide victims, race field",NYPD,BLACK,173,Black,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+"NYC 2025 supplementary homicide victims, race field",NYPD,BLACK HISPANIC,12,Hispanic,Explicit Hispanic classification
+"NYC 2025 supplementary homicide victims, race field",NYPD,WHITE,22,White,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+"NYC 2025 supplementary homicide victims, race field",NYPD,WHITE HISPANIC,90,Hispanic,Explicit Hispanic classification
+"Chicago arrests, all recorded 2025 categories",CPD arrests,AMER INDIAN / ALASKAN NATIVE,37,Other,Indigenous category included in residual requested grouping
+"Chicago arrests, all recorded 2025 categories",CPD arrests,ASIAN / PACIFIC ISLANDER,544,Asian/Pacific Islander,Combined police category
+"Chicago arrests, all recorded 2025 categories",CPD arrests,BLACK,31054,Black,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+"Chicago arrests, all recorded 2025 categories",CPD arrests,BLACK HISPANIC,1169,Hispanic,Explicit Hispanic classification
+"Chicago arrests, all recorded 2025 categories",CPD arrests,UNKNOWN / REFUSED,114,Unknown,Unknown or refused as supplied
+"Chicago arrests, all recorded 2025 categories",CPD arrests,WHITE,4447,White,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+"Chicago arrests, all recorded 2025 categories",CPD arrests,WHITE HISPANIC,11609,Hispanic,Explicit Hispanic classification
+"Chicago violence reduction victims, all recorded 2025 categories",CPD victims,API,15,Asian/Pacific Islander,CPD combined Asian and Pacific Islander code
+"Chicago violence reduction victims, all recorded 2025 categories",CPD victims,BLK,1421,Black,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+"Chicago violence reduction victims, all recorded 2025 categories",CPD victims,I,2,Other,CPD American Indian or Alaska Native code
+"Chicago violence reduction victims, all recorded 2025 categories",CPD victims,UNKNOWN,29,Unknown,Agency did not report a known category
+"Chicago violence reduction victims, all recorded 2025 categories",CPD victims,WBH,29,Hispanic,CPD Black Hispanic code
+"Chicago violence reduction victims, all recorded 2025 categories",CPD victims,WHI,52,White,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+"Chicago violence reduction victims, all recorded 2025 categories",CPD victims,WWH,391,Hispanic,CPD White Hispanic code
+"NYC 2025 supplementary homicide victims, ethnicity field",NYPD,HISPANIC,102,Hispanic,Explicit Hispanic ethnicity takes precedence; otherwise use the combined victim race field.
+"NYC 2025 supplementary homicide victims, ethnicity field",NYPD,[blank],207,Use victim race,Explicit Hispanic ethnicity takes precedence; otherwise use the combined victim race field.

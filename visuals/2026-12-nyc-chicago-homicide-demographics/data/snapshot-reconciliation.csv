@@ -1,0 +1,9 @@
+statistic,recounted,original_snapshot
+NYC incidents,688,688
+NYC incidents with listed suspect,442,442
+NYC suspect-incident pairs,583,583
+NYC victim-incident pairs,856,856
+NYC victim pairs with known demographics,855,855
+Chicago leading charge bookings,148,148
+Chicago any charge bookings,149,149
+Chicago gunshot victimization IDs,1862,1862

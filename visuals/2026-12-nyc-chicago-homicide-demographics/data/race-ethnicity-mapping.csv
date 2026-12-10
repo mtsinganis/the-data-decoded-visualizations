@@ -1,0 +1,31 @@
+system,original,group,rationale
+NYPD,BLACK,Black,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+NYPD,WHITE,White,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+NYPD,BLACK HISPANIC,Hispanic,Explicit Hispanic classification
+NYPD,WHITE HISPANIC,Hispanic,Explicit Hispanic classification
+NYPD,HISPANIC,Hispanic,Explicit Hispanic ethnicity or classification
+NYPD,ASIAN / PACIFIC ISLANDER,Asian/Pacific Islander,Combined police category
+NYPD,AMERICAN INDIAN/ALASKAN NATIVE,Other,Indigenous category included in residual requested grouping
+NYPD,UNKNOWN,Unknown,Agency did not report a known category
+NYPD,[blank],Unknown,Missing source value
+CPD arrests,BLACK,Black,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+CPD arrests,WHITE,White,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+CPD arrests,BLACK HISPANIC,Hispanic,Explicit Hispanic classification
+CPD arrests,WHITE HISPANIC,Hispanic,Explicit Hispanic classification
+CPD arrests,ASIAN / PACIFIC ISLANDER,Asian/Pacific Islander,Combined police category
+CPD arrests,AMER INDIAN / ALASKAN NATIVE,Other,Indigenous category included in residual requested grouping
+CPD arrests,UNKNOWN / REFUSED,Unknown,Unknown or refused as supplied
+CPD arrests,[blank],Unknown,Missing source value
+CPD victims,BLK,Black,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+CPD victims,WHI,White,Separate Hispanic-coded categories support treating this as the non-Hispanic police category
+CPD victims,WBH,Hispanic,CPD Black Hispanic code
+CPD victims,WWH,Hispanic,CPD White Hispanic code
+CPD victims,API,Asian/Pacific Islander,CPD combined Asian and Pacific Islander code
+CPD victims,I,Other,CPD American Indian or Alaska Native code
+CPD victims,UNKNOWN,Unknown,Agency did not report a known category
+CPD victims,[blank],Unknown,Missing source value
+ACS B03002,004,Black,Non-Hispanic Black alone
+ACS B03002,012,Hispanic,Hispanic or Latino of any race
+ACS B03002,003,White,Non-Hispanic White alone
+ACS B03002,006 + 007,Asian/Pacific Islander,Non-Hispanic Asian alone plus Native Hawaiian and Other Pacific Islander alone
+ACS B03002,005 + 008 + 009,Other,Non-Hispanic Indigenous alone plus some other race alone plus two or more races

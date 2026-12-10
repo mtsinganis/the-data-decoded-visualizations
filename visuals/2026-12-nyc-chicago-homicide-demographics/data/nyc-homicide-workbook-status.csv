@@ -1,0 +1,8 @@
+first_suspect_status,race_recorded,victim_rows
+ARRESTED,TRUE,203
+DOA,TRUE,5
+Missing,FALSE,63
+Missing,TRUE,3
+NONE,TRUE,1
+SUICIDE,TRUE,7
+WANTED,TRUE,27
