@@ -1,0 +1,6 @@
+city,category,records
+New York City,Flagged as statistical murder,146
+New York City,No statistical murder flag,710
+Chicago,Firearm homicide,350
+Chicago,Homicide without gunshot injury,77
+Chicago,Non-fatal shooting,1512

@@ -1,0 +1,12 @@
+city,measure,all_sum,known_sum
+Chicago,Any listed homicide charge (18+),100,100
+Chicago,Homicide victims,100,100
+Chicago,Leading homicide arrests (18+),100.00000000000001,100.00000000000001
+Chicago,Resident population,100,100
+Chicago,Shooting victims,100,100
+New York City,Arrests carrying NYPD code 101 (audit only),100,100
+New York City,Firearm homicide victims,100.00000000000001,100.00000000000001
+New York City,Homicide victims,100,100
+New York City,Listed shooting suspects,100,100
+New York City,Resident population,100,100
+New York City,Shooting victims,100,100

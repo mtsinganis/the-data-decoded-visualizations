@@ -1,0 +1,47 @@
+city,slot,statute,description,decision,records
+New York City,Published offense,PL 1251501,"101 | MURDER & NON-NEGL. MANSLAUGHTE | 129 | MANSLAUGHTER,UNCLASSIFIED - NO",Audit only: completion not verifiable,25
+New York City,Published offense,PL 1252001,"101 | MURDER & NON-NEGL. MANSLAUGHTE | 129 | MANSLAUGHTER,UNCLASSIFIED - NO",Audit only: completion not verifiable,21
+New York City,Published offense,PL 1252004,"101 | MURDER & NON-NEGL. MANSLAUGHTE | 129 | MANSLAUGHTER,UNCLASSIFIED - NO",Audit only: completion not verifiable,1
+New York City,Published offense,PL 1252501,"101 | MURDER & NON-NEGL. MANSLAUGHTE | 139 | MURDER,UNCLASSIFIED",Audit only: completion not verifiable,1718
+New York City,Published offense,PL 1252502,"101 | MURDER & NON-NEGL. MANSLAUGHTE | 139 | MURDER,UNCLASSIFIED",Audit only: completion not verifiable,39
+New York City,Published offense,PL 1252503,"101 | MURDER & NON-NEGL. MANSLAUGHTE | 139 | MURDER,UNCLASSIFIED",Audit only: completion not verifiable,11
+New York City,Published offense,PL 1252505,"101 | MURDER & NON-NEGL. MANSLAUGHTE | 139 | MURDER,UNCLASSIFIED",Audit only: completion not verifiable,1
+New York City,Published offense,PL 125251H,"101 | MURDER & NON-NEGL. MANSLAUGHTE | 139 | MURDER,UNCLASSIFIED",Audit only: completion not verifiable,1
+New York City,Published offense,PL 125271A,"101 | MURDER & NON-NEGL. MANSLAUGHTE | 139 | MURDER,UNCLASSIFIED",Audit only: completion not verifiable,13
+New York City,Published offense,PL 125271B,"101 | MURDER & NON-NEGL. MANSLAUGHTE | 139 | MURDER,UNCLASSIFIED",Audit only: completion not verifiable,3
+New York City,Published offense,PL 125271G,"101 | MURDER & NON-NEGL. MANSLAUGHTE | 139 | MURDER,UNCLASSIFIED",Audit only: completion not verifiable,9
+New York City,Published offense,PL 125271H,"101 | MURDER & NON-NEGL. MANSLAUGHTE | 139 | MURDER,UNCLASSIFIED",Audit only: completion not verifiable,8
+New York City,Published offense,PL 125277X,"101 | MURDER & NON-NEGL. MANSLAUGHTE | 139 | MURDER,UNCLASSIFIED",Audit only: completion not verifiable,1
+New York City,Published offense,PL 12527AH,"101 | MURDER & NON-NEGL. MANSLAUGHTE | 139 | MURDER,UNCLASSIFIED",Audit only: completion not verifiable,1
+New York City,Published offense,PL 12527IT,"101 | MURDER & NON-NEGL. MANSLAUGHTE | 139 | MURDER,UNCLASSIFIED",Audit only: completion not verifiable,3
+Chicago,1,720 ILCS 5.0/9-1-A-1,MURDER - FIRST DEGREE,Included completed murder,135
+Chicago,1,720 ILCS 5.0/9-1-A-1,MURDER - FIRST DEGREE (ATTEMPT),Excluded attempt,116
+Chicago,1,720 ILCS 5.0/9-1-A-2,MURDER - STRONG PROBABILITY DEATH/INJURE,Included completed murder,3
+Chicago,1,720 ILCS 5.0/9-1-A-2,MURDER - STRONG PROBABILITY DEATH/INJURE (ATTEMPT),Excluded attempt,6
+Chicago,1,720 ILCS 5.0/9-1-A-3,MURDER - OTHER FORCIBLE FELONY,Included completed murder,10
+Chicago,1,720 ILCS 5.0/9-2,MURDER - SECOND DEGREE MURDER (ATTEMPT),Excluded attempt,1
+Chicago,1,720 ILCS 5.0/9-3-A,MANSLAUGHTER - INVOLUNTARY,Excluded other charge,2
+Chicago,1,720 ILCS 5.0/9-3-A,MANSLAUGHTER - INVOLUNTARY - FAMILY MEMBER,Excluded other charge,1
+Chicago,1,720 ILCS 5.0/9-3-A,RECKLESS HOMICIDE,Excluded other charge,1
+Chicago,1,720 ILCS 5.0/9-3-A,RECKLESS HOMICIDE/MOTOR VEHICLE,Excluded other charge,1
+Chicago,1,9-8-020(C)(1),DISOBEY RED CIRCULAR STEADY SIGNAL STOP,Excluded other charge,1
+Chicago,2,720 ILCS 5.0/9-1-A-1,MURDER - FIRST DEGREE,Included completed murder,10
+Chicago,2,720 ILCS 5.0/9-1-A-1,MURDER - FIRST DEGREE (ATTEMPT),Excluded attempt,43
+Chicago,2,720 ILCS 5.0/9-1-A-2,MURDER - STRONG PROBABILITY DEATH/INJURE,Included completed murder,13
+Chicago,2,720 ILCS 5.0/9-1-A-2,MURDER - STRONG PROBABILITY DEATH/INJURE (ATTEMPT),Excluded attempt,4
+Chicago,2,720 ILCS 5.0/9-1-A-3,MURDER - OTHER FORCIBLE FELONY,Included completed murder,5
+Chicago,2,720 ILCS 5.0/9-3-A,RECKLESS HOMICIDE,Excluded other charge,1
+Chicago,2,720 ILCS 5.0/9-3-A,RECKLESS HOMICIDE/MOTOR VEHICLE,Excluded other charge,1
+Chicago,2,720 ILCS 5.0/9-3.4-A,CONCEAL HOMICIDAL DEATH,Excluded other charge,2
+Chicago,2,9-8-020(C)(1),DISOBEY RED CIRCULAR STEADY SIGNAL STOP,Excluded other charge,1
+Chicago,3,720 ILCS 5.0/9-1-A-1,MURDER - FIRST DEGREE,Included completed murder,4
+Chicago,3,720 ILCS 5.0/9-1-A-1,MURDER - FIRST DEGREE (ATTEMPT),Excluded attempt,16
+Chicago,3,720 ILCS 5.0/9-1-A-2,MURDER - STRONG PROBABILITY DEATH/INJURE,Included completed murder,5
+Chicago,3,720 ILCS 5.0/9-1-A-2,MURDER - STRONG PROBABILITY DEATH/INJURE (ATTEMPT),Excluded attempt,1
+Chicago,3,720 ILCS 5.0/9-1-A-3,MURDER - OTHER FORCIBLE FELONY,Included completed murder,3
+Chicago,4,720 ILCS 5.0/9-1-A-1,MURDER - FIRST DEGREE,Included completed murder,2
+Chicago,4,720 ILCS 5.0/9-1-A-1,MURDER - FIRST DEGREE (ATTEMPT),Excluded attempt,1
+Chicago,4,720 ILCS 5.0/9-1-A-2,MURDER - STRONG PROBABILITY DEATH/INJURE,Included completed murder,4
+Chicago,4,720 ILCS 5.0/9-1-A-3,MURDER - OTHER FORCIBLE FELONY,Included completed murder,2
+Chicago,4,720 ILCS 5.0/9-3-A,RECKLESS HOMICIDE/MOTOR VEHICLE,Excluded other charge,1
+Chicago,4,720 ILCS 5.0/9-3.4-A,CONCEAL HOMICIDAL DEATH,Excluded other charge,1

@@ -1,0 +1,25 @@
+check,value
+NYC shooting incidents,688
+NYC incidents with a listed suspect,442
+NYC incidents without a listed suspect,246
+NYC incidents with a listed suspect (%),64.24418604651163
+NYC suspect-incident records,583
+NYC suspects with known demographics,583
+NYC suspects with unknown demographics,0
+NYC distinct suspect IDs,583
+NYC shooting-victim records,856
+NYC shooting victims with unknown demographics,1
+NYC qualifying code 101 arrest records (audit only),1855
+NYC supplementary homicide victim rows,309
+NYC supplementary homicide distinct incident IDs,298
+NYC supplementary homicide victim rows with first suspect marked arrested,203
+Chicago leading homicide arrests,148
+Chicago arrests with qualifying homicide charge in any of four slots,149
+Chicago homicide victims,427
+Chicago homicide victimizations with unspecified murder degree (01XX),5
+NYC incident duplicate rows removed,0
+NYC suspect duplicate rows removed,0
+NYC shooting victim duplicate rows removed,0
+NYC arrest candidate duplicate rows removed,0
+Chicago arrest candidate duplicate rows removed,0
+Chicago violence victim duplicate rows removed,0

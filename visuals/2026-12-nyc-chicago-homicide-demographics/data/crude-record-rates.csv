@@ -1,0 +1,37 @@
+city,measure,group,records,all_age_residents,records_per_100k_all_age_residents
+New York City,Shooting victims,Black,605,1620237,37.34021627700145
+New York City,Shooting victims,Hispanic,213,2542719,8.37685957433755
+New York City,Shooting victims,White,18,2535059,0.710042645950252
+New York City,Shooting victims,Asian/Pacific Islander,18,1396752,1.2887040791779787
+New York City,Shooting victims,Other,1,489862,0.2041391248963994
+New York City,Homicide victims,Black,173,1620237,10.67745027425
+New York City,Homicide victims,Hispanic,102,2542719,4.011453880668686
+New York City,Homicide victims,White,22,2535059,0.8678299006058636
+New York City,Homicide victims,Asian/Pacific Islander,11,1396752,0.7875413817198759
+New York City,Homicide victims,Other,1,489862,0.2041391248963994
+Chicago,Leading homicide arrests (18+),Black,106,714580,14.833888437963559
+Chicago,Leading homicide arrests (18+),Hispanic,38,828696,4.58551748771564
+Chicago,Leading homicide arrests (18+),White,3,848592,0.3535267831890944
+Chicago,Leading homicide arrests (18+),Asian/Pacific Islander,1,220604,0.4533009374263386
+Chicago,Leading homicide arrests (18+),Other,0,119146,0
+Chicago,Any listed homicide charge (18+),Black,107,714580,14.973830781717933
+Chicago,Any listed homicide charge (18+),Hispanic,38,828696,4.58551748771564
+Chicago,Any listed homicide charge (18+),White,3,848592,0.3535267831890944
+Chicago,Any listed homicide charge (18+),Asian/Pacific Islander,1,220604,0.4533009374263386
+Chicago,Any listed homicide charge (18+),Other,0,119146,0
+Chicago,Homicide victims,Black,321,714580,44.921492345153794
+Chicago,Homicide victims,Hispanic,82,828696,9.895064052439013
+Chicago,Homicide victims,White,17,848592,2.0033184380715348
+Chicago,Homicide victims,Asian/Pacific Islander,5,220604,2.266504687131693
+Chicago,Homicide victims,Other,0,119146,0
+Chicago,Shooting victims,Black,1376,714580,192.56066500601753
+Chicago,Shooting victims,Hispanic,399,828696,48.14793362101422
+Chicago,Shooting victims,White,43,848592,5.067217225710353
+Chicago,Shooting victims,Asian/Pacific Islander,14,220604,6.346213123968741
+Chicago,Shooting victims,Other,2,119146,1.6786127943867188
+Chicago,Any listed homicide charge (18+),Black and Hispanic,145,1543276,9.395597417441858
+Chicago,Homicide victims,Black and Hispanic,403,1543276,26.11328109813151
+Chicago,Leading homicide arrests (18+),Black and Hispanic,144,1543276,9.330800193873293
+Chicago,Shooting victims,Black and Hispanic,1775,1543276,115.01507183420205
+New York City,Homicide victims,Black and Hispanic,275,4162956,6.605882935106688
+New York City,Shooting victims,Black and Hispanic,818,4162956,19.649499057880988
