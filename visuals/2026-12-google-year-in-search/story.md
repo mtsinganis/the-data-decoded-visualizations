@@ -1,7 +1,7 @@
 ---
 title: "2026: The World in Google Searches"
 slug: "google-year-in-search-2026"
-date: "2026-12-11"
+date: "2026-12-12"
 topics:
   - Search trends
   - FIFA World Cup
