@@ -253,12 +253,12 @@ heatmap2 <- function(svg = FALSE) {
          svg, y = 1.41)
 }
 
-export_chart("world-cup-rank-bands-v2", map_height2, world_map2)
-export_chart("top-trends-rank-bands-v2", bar_height2, bars_chart2)
-export_chart("beyond-world-cup-grid-minimal-v2", grid_height(region_order), grid_layout)
-export_chart("top-trends-country-heatmap-v2", heat_height, heatmap2)
+export_chart("world-cup-rank-bands", map_height2, world_map2)
+export_chart("top-trends-rank-bands", bar_height2, bars_chart2)
+export_chart("beyond-world-cup-grid-minimal", grid_height(region_order), grid_layout)
+export_chart("top-trends-country-heatmap", heat_height, heatmap2)
 
-export_chart("beyond-world-cup-grid-africa-europe-oceania-v2", split_height,
+export_chart("beyond-world-cup-grid-africa-europe-oceania", split_height,
              function(svg) grid_layout(svg, regions = regions_eao, panel = "Part 1 of 2 · Africa, Europe & Oceania · 28 of 57 places"))
-export_chart("beyond-world-cup-grid-americas-asia-v2", split_height,
+export_chart("beyond-world-cup-grid-americas-asia", split_height,
              function(svg) grid_layout(svg, regions = regions_aa, panel = "Part 2 of 2 · Americas & Asia · 29 of 57 places"))

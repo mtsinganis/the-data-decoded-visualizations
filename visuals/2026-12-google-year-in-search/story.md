@@ -11,13 +11,13 @@ description: "The FIFA World Cup led 41 of 57 comparable Google trending lists. 
 status: published
 featured: true
 charts:
-  - file: plots/world-cup-rank-bands-v2.svg
+  - file: plots/world-cup-rank-bands.svg
     alt: "World map of the men’s FIFA World Cup in Google’s general 2026 trending lists. It ranked first in 41 of 57 comparable countries and territories, second to fifth in nine, and sixth to tenth in two. It appeared in 91% of lists. Gold prices led in India and the men’s T20 Cricket World Cup led in Pakistan. Separate gray fills mark places outside the top 10 and places without comparable data. An inset enlarges Europe."
-  - file: plots/top-trends-rank-bands-v2.svg
+  - file: plots/top-trends-rank-bands.svg
     alt: "Stacked bars show how often topics appeared in 57 general Google top 10 trending lists in 2026. The FIFA World Cup appears in 52 lists, including 41 first places. The Winter Olympics and Claude appear in 21 each, and Google Gemini in 20. Claude or Gemini appears in 31 distinct lists, with both in 10. Bar segments show rank 1, ranks 2–5, and ranks 6–10."
-  - file: plots/beyond-world-cup-grid-minimal-v2.svg
+  - file: plots/beyond-world-cup-grid-minimal.svg
     alt: "A grid shows the leading remaining Google search trend in each of 57 locations after FIFA World Cup-related searches were removed from the 2026 lists. Flags and names identify places, and numbers show ranks in Google’s original lists. There are 33 distinct leading topics. Examples include a Baltic Sea whale in Germany, power outage schedules in Ukraine, MetaMask in Japan and El Niño in Uruguay."
-  - file: plots/top-trends-country-heatmap-v2.svg
+  - file: plots/top-trends-country-heatmap.svg
     alt: "Heatmap of 57 countries and territories grouped by region and 12 recurring Google trending topics in 2026. Numbers show the original ranks and darker blue marks higher ranks. Blank cells mean the topic fell outside the published top 10. Gemini appears in 17 of 21 Asian lists and in three of 36 lists elsewhere. Claude appears in eight Asian, five European and five Americas lists."
 ---
 
@@ -25,7 +25,7 @@ Google publishes separate Year in Search lists by place and by theme. We compare
 
 ## Interpretation
 
-<!-- chart: plots/world-cup-rank-bands-v2.svg -->
+<!-- chart: plots/world-cup-rank-bands.svg -->
 
 ## The World Cup reached 52 of 57 top tens
 
@@ -33,7 +33,7 @@ The tournament ranked first in **71.9%** of the comparable lists and appeared in
 
 Two other leaders show how much the rankings could differ. In India, gold prices ranked first and the FIFA World Cup came fourth. In Pakistan, the men’s T20 Cricket World Cup led, with the FIFA tournament ninth.
 
-<!-- chart: plots/top-trends-rank-bands-v2.svg -->
+<!-- chart: plots/top-trends-rank-bands.svg -->
 
 ## Gemini appeared much more often in the Asian sample
 
@@ -43,7 +43,7 @@ Claude appeared in **21** lists and Gemini in **20**. At least one made **31 of 
 
 The lists track search surges. They cannot tell us how many people use an AI tool, its market share or its overall search volume.
 
-<!-- chart: plots/beyond-world-cup-grid-minimal-v2.svg -->
+<!-- chart: plots/beyond-world-cup-grid-minimal.svg -->
 
 ## Beyond the FIFA World Cup, 33 topics led
 
@@ -51,7 +51,7 @@ The original lists had **14** distinct leaders. Removing confirmed FIFA World Cu
 
 Dolly Parton led the remaining searches in both the United States and the United Kingdom. Germany’s was a Baltic Sea whale, Switzerland’s was Crans-Montana, and Greece’s was the Fuel Pass subsidy. Ukraine’s was its power outage schedule. Claude led in Argentina and Chile, MetaMask in Japan, and gold prices in India. The grid shows the position of each term in Google’s original list.
 
-<!-- chart: plots/top-trends-country-heatmap-v2.svg -->
+<!-- chart: plots/top-trends-country-heatmap.svg -->
 
 ## Explore the rankings by country
 
@@ -68,9 +68,9 @@ We grouped close translations and spellings and counted each place once per topi
 Maps use Natural Earth geometry and flags are from flag-icons. [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) · [Flag artwork and license](https://github.com/lipis/flag-icons/blob/v7.5.0/LICENSE)
 
 <!-- X-only ALT descriptions
-beyond-world-cup-grid-africa-europe-oceania-v2.png
+beyond-world-cup-grid-africa-europe-oceania.png
 Part 1 of 2 of the 57-location analysis, showing Africa, Europe and Oceania. Flags mark 28 places, with their leading Google trend after FIFA World Cup-related searches were removed and its rank in the original list. The Arab Cup led in Egypt, a Baltic Sea whale in Germany, and the Winter Olympics in Australia and New Zealand. Across both panels, 33 distinct topics led after exclusions.
 
-beyond-world-cup-grid-americas-asia-v2.png
+beyond-world-cup-grid-americas-asia.png
 Part 2 of 2 of the 57-location analysis, showing the Americas and Asia. Flags mark 29 places, with their leading Google trend after FIFA World Cup-related searches were removed and its rank in the original list. Claude led in Argentina and Chile, gold prices in India, MetaMask in Japan, and Gemini in seven Asian locations. Across both panels, 33 distinct topics led after exclusions.
 -->
