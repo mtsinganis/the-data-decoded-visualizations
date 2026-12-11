@@ -24,9 +24,14 @@ height <- 7.82
 
 draw <- function(svg) {
   grid.newpage()
-  header(height, c("Gemini appeared in 17 of 21", "Asian top 10 trending lists"),
-         c("Share of included places where each product appeared",
-           "in Google’s general top 10 trending searches in 2026"))
+  title <- c("Gemini’s search trends were", "concentrated in Asia")
+  subtitle <- c("Share of included countries and territories where each AI product",
+                "appeared among Google’s top 10 trending searches in 2026.")
+  stopifnot(all(vapply(title, label_width, numeric(1), size = 34, face = "Black") <= chart_width - 2 * left),
+            all(vapply(subtitle, label_width, numeric(1), size = 19) <= chart_width - 2 * left))
+  for (i in seq_along(title)) label(title[i], left, height - c(.688, 1.092)[i], 34, "Black", vjust = 0)
+  for (i in seq_along(subtitle)) label(subtitle[i], left, height - c(1.348, 1.648)[i], 19,
+                                       color = support, vjust = 0)
   x0 <- 1.90
   x1 <- 7.12
   low <- 1.80
@@ -51,14 +56,15 @@ draw <- function(svg) {
   for (i in seq_len(nrow(marks))) {
     x <- plot_x(marks$share[i]) + .10
     y <- plot_y(marks$y[i])
-    pct <- paste0(format(round(marks$share[i], 1), trim = TRUE), "%")
+    pct <- sprintf("%d%%", floor(marks$share[i] + .5))
     count <- sprintf("(%d/%d)", marks$count[i], marks$locations[i])
     label(pct, x, y, 16, "Bold", colors[[marks$product[i]]])
     label(count, x + label_width(pct, 16, "Bold") + .095, y, 14, color = support)
   }
 
-  footer(paste("57 comparable countries and territories. Rankings track search surges",
-               "and give no usage or market-share figures. Japan’s cutoff was Nov 20."),
-         svg, y = 1.47)
+  footer(paste("Rankings measure surges in search interest, not total search volume or product adoption.",
+               "Regional coverage varies across the 57 included countries and territories.",
+               "Japan’s cutoff was Nov 20."),
+         svg, y = 1.56)
 }
 export_chart("ai-regional-prevalence", height, draw)
