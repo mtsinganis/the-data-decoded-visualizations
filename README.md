@@ -49,7 +49,7 @@ git checkout -b codex/2026-10-my-next-topic
 
 ### 2. Create the draft and make the charts
 
-For future charts, use bundled **Lato Black 900** titles, **Lato Regular 400** supporting text/annotations/footer content, and **Lato Bold 700** direct labels and Source:/Notes: field names. Exact files/license and current starting sizes are in [brand notes](brand-exploration/README.md) and [font notes](brand-exploration/fonts/lato/README.md). Load exact files and reject substitution. Keep mandatory Source, optional Notes, compact paragraphs with one space after each colon, and the established divider/pterosaur signature. Existing historical exports and comparison studies stay intact; do not extract shared R functions yet.
+For future charts, use bundled **Lato Black 900** titles, **Lato Regular 400** supporting text/annotations/footer content, and **Lato Bold 700** direct labels and Source:/Notes: field names. Exact files/license and current starting sizes are in [brand notes](brand-exploration/README.md) and [font notes](brand-exploration/fonts/lato/README.md). Load exact files and reject substitution. Keep mandatory Source, optional Notes, compact paragraphs with one space after each colon, and the established divider/pterosaur signature. Keep historical exports and comparison studies intact. Historical chart implementations should stay in their existing projects.
 
 
 In the RStudio Console, source the initializer from the repository root. It refuses to reuse an existing project path and creates a draft `story.md`:
@@ -166,6 +166,62 @@ Start-Process 'https://mtsinganis.github.io/the-data-decoded-visualizations/proj
 Check the published chart and full-size link there. Post to [X](https://x.com/TheDataDecoded) manually after reviewing `post.md`.
 
 For migration history and the Quarto rollback procedure, see [MIGRATION.md](MIGRATION.md).
+
+## Isometric bar charts
+
+[`R/geom_isometric_bar.R`](R/geom_isometric_bar.R) draws a rectangular grid of signed bars with an orthographic projection. It returns a ggplot object and uses vector faces in SVG. This library is an exception for a new chart type. Keep historical chart code in its existing projects.
+
+Source the file from a project’s `analysis.R` when running from the repository root. If you run from `visuals/<topic>/`, use `source("../../R/geom_isometric_bar.R")`.
+
+```r
+source("R/geom_isometric_bar.R")
+
+grid_data <- expand.grid(year = 2023:2025,
+                         month = factor(c("Jan", "Feb"), levels = c("Jan", "Feb")))
+grid_data$value <- c(-2, 0, 3, NA, -1, 4)
+
+p <- isometric_bar_chart(grid_data, year, month, value,
+                         palette = c("#28549A", "#F0F1EE", "#B64223"),
+                         colour_limits = c(-3, 5), legend_title = "Change")
+p
+
+tip <- project_isometric(p, 2025, "Feb", 4)
+p + ggplot2::annotate("text", x = tip$x, y = tip$y,
+                      label = "Peak", vjust = -0.6)
+```
+
+For editorial and social media visualizations from The Data Decoded, generally use `axis_style = "compact"`. Use `"detached"` for complex geometries or when regular axis alignment matters, and `"none"` for layouts driven by custom annotations. The function defaults to `"detached"` for backward compatibility.
+
+Pass bare column names or literal strings. Numeric, `Date` and `POSIXct` dimensions sort in ascending order, factors follow their levels, and strings use lexicographic order. Observed levels are spaced evenly. Use `x_order` and `y_order` to set a different order or include unused levels, supplying the same coordinate types as the columns. `x_breaks` and `y_breaks` select tick labels by their original values. `NULL` chooses up to seven evenly spaced ticks and an empty vector suppresses the corresponding labels.
+
+| Options | Interpretation |
+| --- | --- |
+| `angle`, `rotation` | Elevation in degrees, strictly between 0 and 90, and azimuth in `[0, 360)`. Azimuth 0 views from +x, and 90 from +y. The default 35.264° elevation and 315° azimuth are isometric. Other cameras use the same orthographic projection. |
+| `height_scale`, `baseline` | Height equals `(z - baseline) * height_scale`. One horizontal grid interval is one world unit. The default scale makes the largest absolute displacement `0.48 * max(3, sqrt(nx * ny))` grid units using the x and y level counts. Use the same explicit scale for comparable views. The baseline defaults to 0. |
+| `bar_width`, `bar_depth` | Footprint fractions of one grid interval along x and y. Both are in `(0, 1]` and default to 0.88. |
+| `palette`, `palette_type`, `colour_limits`, `colour_midpoint` | Supply two or more opaque R colours in ascending value order. `palette_type` can be `"sequential"`, `"diverging"` or `"auto"` (default). Auto uses a diverging scale when the colour range straddles the baseline or you provide a midpoint. Fixed limits clamp colours and preserve bar heights. Diverging limits must bracket the midpoint, which defaults to the baseline. |
+| `shading`, `border_width`, `border_colour` | `shading` controls light and dark face tints on `[0, 1]`, default 0.22. Cuboid stroke width is in ggplot2 linewidth units, default 0. `border_colour` defaults to `"#435164"` and also outlines flat tiles. |
+| `axis_style`, `show_axis_lines`, `show_baseline` | `"detached"` (default) puts tick axes at the minimum of the baseline and observed values. `"compact"` places labels near the lower projected silhouette and defaults to hiding axis lines and ticks. At cardinal rotations compact uses detached positioning. `"none"` suppresses horizontal axes, ticks, labels and titles. The baseline frame is independent and shown by default. |
+| `x_title`, `y_title` | Optional titles for the first and second horizontal dimensions, placed below and to the left of the panel. |
+| `show_legend`, `legend_title`, `legend_position` | The colourbar is shown by default and named after the value column. Set its position to `"bottom"` (default), `"top"`, `"left"` or `"right"`. |
+| `legend_breaks`, `legend_labels`, `legend_accuracy`, `legend_reference` | Supply distinct numeric breaks within the colour limits, a formatter function or text labels matching explicit breaks, or a rounding increment such as `legend_accuracy = 0.01`. Automatic breaks include the in-range baseline or diverging midpoint for a varying scale. Set `legend_reference = FALSE` for ordinary automatic breaks. Explicit breaks take precedence. |
+| `legend_width`, `legend_height` | Physical dimensions of the colour ramp in inches. Omitted dimensions use the default for its orientation. |
+| `label_family`, `label_colour`, `axis_text_size` | Use these to style the projected tick labels. The text size is in ggplot2 millimetres, default 3.4. |
+
+A value equal to the baseline draws an outlined flat tile. With a nonzero baseline, a numeric zero is a regular bar. `NA` and unobserved pairs leave open cells. Duplicate pairs produce an error, including pairs with missing values.
+
+`project_isometric(plot, x, y, z, x_offset = 0, y_offset = 0)` returns projected `x` and `y` columns using the plot’s ordering, baseline and camera. Pass the original coordinates and value. Arguments can be scalar or share a common length. Offsets move coordinates by fractions of a horizontal grid interval, so `±bar_width / 2` and `±bar_depth / 2` locate footprint corners. Project each endpoint or corner for segments, outlines and reference planes. Additional ggplot layers draw in layer order, so an annotation added with `+` sits above the bars. Allow space for long labels with ggplot2::expand_limits(). Keep the fixed aspect ratio and linear projected axes.
+
+For exact cell lookup, dense grids or values hidden by nearer bars, use a heatmap or small multiples alongside the isometric view. Viewed from above, a negative prism presents its top face at the baseline. The bottom of a negative bar and parts of neighbouring bars can be hidden by intervening bars. Compact labels follow the lower projected silhouette while preserving the prism geometry. For long labels or small output sizes, choose fewer breaks or reduce the label size. Large grids increase vector file size in proportion to the number of visible faces. At steep or near-cardinal views, choose fewer ticks to avoid crowding.
+
+Run the synthetic examples and tests from the repository root. The library uses `ggplot2` (3.5.0 or later) and `scales`. The demo also uses `ragg`, `svglite`, `systemfonts`, `png` and `rsvg`, with the existing [SVG font requirements](visuals/2026-10-eu-youth-unemployment/requirements-svg.txt). Set `TDD_PYTHON` if those requirements are installed in a different Python environment.
+
+```powershell
+Rscript examples/isometric-bar/demo.R
+Rscript examples/isometric-bar/test.R
+```
+
+The demo script produces 300 dpi PNGs and self-contained SVGs in [`examples/isometric-bar/exports/`](examples/isometric-bar/exports/). Pass an optional output directory to render elsewhere. A second argument of `compact` renders only the two compact comparisons for Demos A and D, with `-compact` filename suffixes. Use a separate output directory to keep a prior set of exports for comparison.
 
 ## Website design preview
 
