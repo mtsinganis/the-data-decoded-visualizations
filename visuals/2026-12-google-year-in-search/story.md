@@ -21,7 +21,7 @@ charts:
     alt: "Heatmap of 57 countries and territories grouped by region and 12 recurring Google trending topics in 2026. Numbers show the original ranks and darker blue marks higher ranks. Blank cells mean the topic fell outside the published top 10. Gemini appears in 17 of 21 Asian lists and in three of 36 lists elsewhere. Claude appears in eight Asian, five European and five Americas lists."
 ---
 
-The men’s FIFA World Cup led Google’s 2026 trending search lists in **41 of 57** comparable countries and territories. Generative AI tools also crossed borders, with Gemini especially widespread in Asia. Looking past the tournament brings more local stories into view, from a Baltic Sea whale to Ukraine’s power outage schedules.
+Google publishes separate Year in Search lists by place and by theme. We compared the general lists to see which searches crossed borders and what led once tournament-related searches were removed.
 
 ## Interpretation
 
@@ -35,13 +35,13 @@ Two other leaders show how much the rankings could differ. In India, gold prices
 
 <!-- chart: plots/top-trends-rank-bands-v2.svg -->
 
-## Gemini appeared in 17 of 21 Asian lists
+## Gemini appeared much more often in the Asian sample
 
-Claude appeared in **21** top 10 lists and Google Gemini in **20**. At least one appeared in **31 of 57 places (54.4%)**, including **10** where both appeared. Identified generative AI products ranked first in **three** places and reached the top five in **21**.
+Google Gemini appeared in **17 of 21** included Asian countries and territories (**81.0%**) and **3 of 36** included places elsewhere (**8.3%**). The comparison covers the places with comparable lists in this study.
 
-Gemini appeared in **17 of 21** Asian lists (**81.0%**) and **3 of 36** elsewhere (**8.3%**). Claude appeared in as many lists as the Winter Olympics, though the Olympics ranked higher overall, with 17 appearances in positions two to five compared with eight for Claude. ChatGPT appeared in Iraq and Vietnam, and Grok appeared in Hong Kong.
+Claude appeared in **21** lists and Gemini in **20**. At least one made **31 of 57** lists (**54.4%**), including **10** with both. A generative AI product ranked first in three places and reached the top five in 21. The Winter Olympics matched Claude’s reach but placed second to fifth in 17 lists, compared with eight for Claude.
 
-These figures describe surges in search interest. They cannot be used to estimate adoption, market share, user counts or absolute search popularity.
+The lists track search surges. They cannot tell us how many people use an AI tool, its market share or its overall search volume.
 
 <!-- chart: plots/beyond-world-cup-grid-minimal-v2.svg -->
 
