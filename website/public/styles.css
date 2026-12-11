@@ -1,5 +1,8 @@
 @font-face { font-family: "Lato"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/Lato-Regular.ttf") format("truetype"); }
 @font-face { font-family: "Lato"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/Lato-Bold.ttf") format("truetype"); }
+/* Source Serif 4.005R: https://github.com/adobe-fonts/source-serif/releases/tag/4.005R */
+@font-face { font-family: "Source Serif 4"; font-style: normal; font-weight: 200 900; font-display: swap; src: url("fonts/SourceSerif4Variable-Roman.ttf.woff2") format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-style: italic; font-weight: 200 900; font-display: swap; src: url("fonts/SourceSerif4Variable-Italic.ttf.woff2") format("woff2"); }
 button, input, select, textarea { font: inherit; }
 :root {
   color-scheme: light;
@@ -53,9 +56,22 @@ h3 { line-height: 1.3; margin: .35rem 0 .55rem; }
 .card-copy p:last-child { margin-bottom: 0; }
 .back { display: inline-block; margin: 1.5rem 0 2rem; }
 .project { max-width: 1000px; }
-.project header, .story { max-width: 70ch; }
+.project header { max-width: 70ch; }
+/* Match the approved desktop preview: 630px for the header and 700px for the story at 16px root size. */
+.project > header { max-width: 39.375rem; }
+.project .story { max-width: 43.75rem; }
 .lede { font-size: 1.2rem; }
 .story { font-size: 1.05rem; line-height: 1.7; overflow-wrap: break-word; }
+.project > header > h1,
+.project .story :where(h1, h2, h3, h4, h5, h6) {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 650;
+}
+.project > header > .lede,
+.project .story :where(p, ul, ol, dl, blockquote, table) {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 400;
+}
 .story p { margin: 0 0 1.1rem; }
 .introduction { margin: 2rem 0 3rem; }
 .charts { display: grid; gap: 2rem; }

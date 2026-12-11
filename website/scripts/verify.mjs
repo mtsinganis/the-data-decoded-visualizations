@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { mkdtemp, mkdir, readFile, readdir, rm, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { getDraftProjects, getProjects } from '../src/lib/projects.js';
@@ -35,6 +36,18 @@ const firstProject = gallery.match(/href="[^"]*\/projects\/([^/]+)\/"/);
 assert.equal(firstProject?.[1], projects[0].slug, 'gallery follows project ordering');
 for (const file of ['Lato-Regular.ttf', 'Lato-Bold.ttf', 'Lato-OFL.txt']) {
   assert.deepEqual(await readFile(path.join(dist, 'fonts', file)), await readFile(path.resolve('../assets/fonts/lato', file)), 'public Lato must match licensed asset');
+}
+// SHA-256 of the upstream Source Serif 4.005R webfonts and SIL Open Font License.
+const sourceSerifAssets = {
+  'SourceSerif4Variable-Roman.ttf.woff2': '940a76eda1388de39d38c8e7a79bf6ea058a387faee0a9f33c8d25c6ba05e1be',
+  'SourceSerif4Variable-Italic.ttf.woff2': '9d28b5749a1ad096a295cb607c521bd1af4cd9979b6f37332daf70143149fb44',
+  'SourceSerif4-OFL.md': '75784a295293a8992f5a8d99210566e0064a012e6dab6731305e3787f15896c7',
+};
+for (const [file, checksum] of Object.entries(sourceSerifAssets)) {
+  const contents = await readFile(path.join(dist, 'fonts', file));
+  const upstreamBytes = file.endsWith('.md') ? contents.toString('utf8').replaceAll('\r\n', '\n') : contents;
+  assert.equal(createHash('sha256').update(upstreamBytes).digest('hex'), checksum,
+    file + ' must match the official Source Serif 4.005R release');
 }
 assert.deepEqual(await readFile(path.join(dist, 'brand/the-data-decoded-lockup.svg')), await readFile(path.resolve('../assets/brand/the-data-decoded-lockup.svg')), 'public logo matches permanent asset');
 
@@ -103,6 +116,7 @@ async function filesIn(dir, prefix = '') {
 }
 const expected = new Set([
   'index.html', 'styles.css', 'fonts/Lato-Regular.ttf', 'fonts/Lato-Bold.ttf', 'fonts/Lato-OFL.txt', 'brand/the-data-decoded-lockup.svg',
+  ...Object.keys(sourceSerifAssets).map((file) => 'fonts/' + file),
   ...projects.map((item) => `projects/${item.slug}/index.html`),
   ...projects.flatMap((item) => item.charts.map((chart) => `chart/${item.slug}/${chart.name}`)),
 ]);
