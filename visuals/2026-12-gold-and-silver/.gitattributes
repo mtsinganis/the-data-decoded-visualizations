@@ -1,0 +1,2 @@
+# Preserve the generated SVG and embedded font licence byte for byte.
+/plots/*.svg binary

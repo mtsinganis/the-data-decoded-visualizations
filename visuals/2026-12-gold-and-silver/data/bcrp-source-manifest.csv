@@ -1,0 +1,6 @@
+file,source_url,retrieved,sha256
+local/bcrp/bcrp-metals.xml,https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD04704XD-PD04702XD/xml/2025-12-01/2026-12-11,2026-12-12,46bb764b1eba0f5ae2885f3f41a870dc3a2c7f12a0948f8cc0e4bb3de96d1e47
+local/bcrp/bcrp-gold.json,https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD04704XD/json/2025-12-01/2026-12-11,2026-12-12,e8cb6de8c0088c9aab0e1fd0640c03dae1ab386732603c4564800ecebc1cfb7d
+local/bcrp/bcrp-silver.json,https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD04702XD/json/2025-12-01/2026-12-11,2026-12-12,7073a6e233828c6a674425a7a89eea0337b70249b4f093014ec4f55b30a4f8c6
+local/bcrp/catalogue.html,https://estadisticas.bcrp.gob.pe/estadisticas/series/diarias/cotizaciones-internacionales,2026-12-12,9fc40ceab810b946a9e566418a5c13810dcdd34d5c93c160a200969056b3cae2
+local/bcrp/terms.html,https://estadisticas.bcrp.gob.pe/estadisticas/series/ayuda/condiciones-de-uso,2026-12-12,be31e534c51c25003715a6487f4641e04dcbff7b4178968a7876b4cca3682b7f
