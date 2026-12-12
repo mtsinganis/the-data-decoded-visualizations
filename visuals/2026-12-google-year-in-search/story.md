@@ -15,6 +15,8 @@ charts:
     alt: "World map of the men’s FIFA World Cup in Google’s general 2026 trending lists. It ranked first in 41 of 57 comparable countries and territories, second to fifth in nine, and sixth to tenth in two. It appeared in 91% of lists. Gold prices led in India and the men’s T20 Cricket World Cup led in Pakistan. Separate gray fills mark places outside the top 10 and places without comparable data. An inset enlarges Europe."
   - file: plots/top-trends-rank-bands.svg
     alt: "Stacked bars show how often topics appeared in 57 general Google top 10 trending lists in 2026. The FIFA World Cup appears in 52 lists, including 41 first places. The Winter Olympics and Claude appear in 21 each, and Google Gemini in 20. Claude or Gemini appears in 31 distinct lists, with both in 10. Bar segments show rank 1, ranks 2–5, and ranks 6–10."
+  - file: plots/ai-regional-prevalence.svg
+    alt: "Grouped bars show Google Gemini and Claude in Google’s 2026 top 10 trending searches. Gemini appeared in 17 of 21 Asian lists (81%) and none of 22 European lists. Claude appeared in 8 of 21 Asian lists (38%) and 5 of 22 European lists (23%). In the Americas, Gemini appeared in 1 of 8 and Claude in 5 of 8. Both appeared in 2 of 4 African lists. In Oceania, Gemini appeared in 0 of 2 and Claude in 1 of 2. The 57 lists track surges in search interest."
   - file: plots/beyond-world-cup-grid-minimal.svg
     alt: "A grid shows the leading remaining Google search trend in each of 57 locations after FIFA World Cup-related searches were removed from the 2026 lists. Flags and names identify places, and numbers show ranks in Google’s original lists. There are 33 distinct leading topics. Examples include a Baltic Sea whale in Germany, power outage schedules in Ukraine, MetaMask in Japan and El Niño in Uruguay."
   - file: plots/top-trends-country-heatmap.svg
@@ -35,11 +37,17 @@ Two other leaders show how much the rankings could differ. In India, gold prices
 
 <!-- chart: plots/top-trends-rank-bands.svg -->
 
-## Gemini appeared much more often in the Asian sample
-
-Google Gemini appeared in **17 of 21** included Asian countries and territories (**81.0%**) and **3 of 36** included places elsewhere (**8.3%**). The comparison covers the places with comparable lists in this study.
+## Claude or Gemini reached 31 of 57 top tens
 
 Claude appeared in **21** lists and Gemini in **20**. At least one made **31 of 57** lists (**54.4%**), including **10** with both. A generative AI product ranked first in three places and reached the top five in 21. The Winter Olympics matched Claude’s reach but placed second to fifth in 17 lists, compared with eight for Claude.
+
+<!-- chart: plots/ai-regional-prevalence.svg -->
+
+## Gemini appeared in 17 Asian lists and none in Europe
+
+Google Gemini appeared in **17 of 21** included Asian lists (**81%**) and **none of 22** European lists. Claude appeared in **8 of 21** Asian lists (**38%**) and **5 of 22** European lists (**23%**). In the Americas, Claude appeared in **5 of 8** lists and Gemini in **1 of 8**.
+
+Each region’s percentages use its own number of comparable lists. Both products appeared in **2 of 4** included African lists. In Oceania, Claude appeared in **1 of 2** lists and Gemini in neither. Those small samples describe the included locations.
 
 The lists track search surges. They cannot tell us how many people use an AI tool, its market share or its overall search volume.
 
