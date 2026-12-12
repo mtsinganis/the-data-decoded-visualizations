@@ -1,0 +1,3 @@
+"metal","common_prices","matched_return_intervals","return_cor_same_date","return_cor_bcrp_vs_prior_nbu_session","return_cor_bcrp_vs_next_nbu_session","median_abs_pct_gap","max_abs_pct_gap","max_gap_date"
+"Gold",244,243,0.596642695392854,-0.0940382967374419,0.475417866136548,0.62521401186405,4.10467144705449,2026-12-04
+"Silver",244,243,0.612703805211583,-0.0796882378045605,0.455162930419891,1.20661854654462,14.9297493864879,2026-01-30
