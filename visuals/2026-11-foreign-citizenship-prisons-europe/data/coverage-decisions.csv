@@ -1,0 +1,50 @@
+iso2,country,space_exclusion,eurostat_exclusion,space_note
+AD,Andorra,,,
+AL,Albania,,,
+AM,Armenia,National prison citizenship count unavailable,,
+AT,Austria,,,"SPACE includes some electronic monitoring, outside psychiatric care and preventive detention"
+AZ,Azerbaijan,,,
+BA,Bosnia and Herzegovina,The Federation and national roll-up leave 789 people unclassified with no reliable citizenship split,Custody categories leave 1340 unclassified and no matching resident counts,
+BE,Belgium,,,"SPACE includes internees and two people in administrative immigration detention"
+BG,Bulgaria,,,
+BY,Belarus,Outside SPACE I 2025,Outside Eurostat prison table,
+CH,Switzerland,,,"SPACE includes administrative immigration detention and some provisional police custody in penal establishments"
+CY,Cyprus,SPACE includes 204 people held in police or investigative facilities with no separate citizenship split,,"Government-controlled area on both sides"
+CZ,Czechia,,,"Includes people in secured forensic detention"
+DE,Germany,,,"Reported foreign figure includes stateless people without a separable count in SPACE"
+DK,Denmark,,,"SPACE includes administrative immigration detention (count unavailable) and excludes halfway houses"
+EE,Estonia,,Eurostat foreign category absorbs nearly all of the SPACE citizenship residual on the same stock count with no separate status split,SPACE leaves 376 people unclassified despite reporting zero in the unknown/other cell
+ES,Spain,,,"SPACE national total covers State Administration including the Basque Country and Catalonia. Includes electronic monitoring and some outside drug treatment."
+FI,Finland,,,SPACE note identifies 12 unknown and 5 stateless people inside the reported foreign count
+FR,France,"National custody total includes French Polynesia and New Caledonia, outside Eurostat FR resident geography","Stock matches the all-territory national count, outside the Eurostat FR resident geography",French source labels the overnight stock 1 February 2025
+GB,United Kingdom,Three components use mixed dates and Northern Ireland counts Irish nationals as domestic. No matched Eurostat resident citizenship breakdown.,Eurostat no longer reports 2024 citizenship counts for the three jurisdictions,
+GE,Georgia,,,
+GR,Greece,,,
+HR,Croatia,,,SPACE includes some electronic monitoring and juvenile educational custody
+HU,Hungary,,,"SPACE includes some electronic monitoring and outside psychiatric care"
+IE,Ireland,,,SPACE reports immigration detention and electronic monitoring
+IS,Iceland,,,
+IT,Italy,,,SPACE includes security detention and semi-liberty
+LI,Liechtenstein,Local prison stock omits sentences served under transfer arrangements abroad,Reported stock cannot be reconciled to the local facility and transferred custody geography,
+LT,Lithuania,,,
+LU,Luxembourg,,,
+LV,Latvia,,,"Domestic prison category may include Latvian recognised non-citizens and the source supplies no separate prison count"
+MC,Monaco,,,Only 38 people in prison. Eurostat does not supply a separate resident stateless count.
+MD,Moldova,,,
+ME,Montenegro,,,
+MK,North Macedonia,,,
+MT,Malta,,,"SPACE includes some administrative immigration detention and outside treatment"
+NL,Netherlands,,,"Adult prison system only. Excludes separate juvenile and forensic institutions and immigration detention. SPACE indicates some electronic monitoring with no count."
+NO,Norway,,,
+PL,Poland,,,
+PT,Portugal,,,"SPACE includes 165 people in administrative immigration detention in Table 2.1"
+RO,Romania,,,
+RS,Serbia,,,
+RU,Russia,Outside SPACE I 2025,Outside Eurostat prison table,
+SE,Sweden,SPACE has no citizenship split for people awaiting a final sentence,,
+SI,Slovenia,,,
+SK,Slovakia,,,
+SM,San Marino,,,
+TR,Türkiye,,,SPACE includes some electronic monitoring and outside psychiatric care
+UA,Ukraine,SPACE covers pre-trial institutions only and lacks matched resident citizenship counts,,
+XK,Kosovo,Outside SPACE I 2025,,

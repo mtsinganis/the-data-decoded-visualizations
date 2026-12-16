@@ -1,0 +1,50 @@
+iso2,country,space_note,space_prison_date,space_prison_total,space_prison_national,space_prison_foreign,eurostat_prison_total,eurostat_prison_national,eurostat_prison_foreign,eurostat_prison_flag_total,eurostat_prison_flag_national,eurostat_prison_flag_foreign,eurostat_prison_date,resident_known_2024,resident_known_2025,space_decision,eurostat_decision,eurostat_prison_unallocated
+AD,Andorra,,2025-01-31,72,20,52,,,,,,,,,,Eurostat lacks matched 2025 resident citizenship counts,Prison citizenship counts unavailable,
+AL,Albania,,2025-01-31,4530,4378,152,4741,4598,143,,,,2024-12-31,,,Eurostat lacks matched 2025 resident citizenship counts,Eurostat lacks matched 2024 resident citizenship counts,0
+AM,Armenia,,2025-01-01,2686,,312,,,,,,,,,,National prison citizenship count unavailable,Prison citizenship counts unavailable,
+AT,Austria,"SPACE includes some electronic monitoring, outside psychiatric care and preventive detention",2025-01-31,9693,4572,5121,9657,4536,5121,,,,2024-12-31,9137986,9175337,Included,Eligible,0
+AZ,Azerbaijan,,2025-01-01,27673,27046,604,,,,,,,,,,Eurostat lacks matched 2025 resident citizenship counts,Prison citizenship counts unavailable,
+BA,Bosnia and Herzegovina,,2025-01-31,1982,1130,63,4083,2674,69,,,,2024-12-31,,,The Federation and national roll-up leave 789 people unclassified with no reliable citizenship split,Custody categories leave 1340 unclassified and no matching resident counts,1340
+BE,Belgium,SPACE includes internees and two people in administrative immigration detention,2025-01-31,12613,6810,5403,12581,6810,5711,,,,2024-12-31,11792306,11861556,Included,Eligible,60
+BG,Bulgaria,,2025-01-31,5404,5237,167,5440,5268,172,,,,2024-12-31,6441338,6431211,Included,Eligible,0
+BY,Belarus,,,,,,,,,,,,,,,Outside SPACE I 2025,Outside Eurostat prison table,
+CH,Switzerland,SPACE includes administrative immigration detention and some provisional police custody in penal establishments,2025-01-31,6994,1925,5069,6722,1921,4801,,,,31 January of following year per Eurostat metadata,8959684,9048367,Included,Eligible,0
+CY,Cyprus,Government-controlled area on both sides,2025-01-31,1081,493,588,965,444,521,,,,2024-12-31,966365,982966,SPACE includes 204 people held in police or investigative facilities with no separate citizenship split,Eligible,0
+CZ,Czechia,Includes people in secured forensic detention,2024-12-31,19430,17833,1597,19430,17833,1597,,,,2024-12-31,10900191,10909093,Included,Eligible,0
+DE,Germany,Reported foreign figure includes stateless people without a separable count in SPACE,2025-03-31,57812,30387,27425,58798,,,,,,30 November and 31 March per Eurostat metadata,83326391,83450211,Included,Prison citizenship counts unavailable,
+DK,Denmark,SPACE includes administrative immigration detention (count unavailable) and excludes halfway houses,2025-01-31,4197,3134,1063,4167,3112,1055,,,,2024-09-01,5952671,5984253,Included,Eligible,0
+EE,Estonia,SPACE leaves 376 people unclassified despite reporting zero in the unknown/other cell,2025-01-01,1637,1088,173,1637,1090,547,,,,2024-12-31,1311578,1309044,Included,Eurostat foreign category absorbs nearly all of the SPACE citizenship residual on the same stock count with no separate status split,0
+ES,Spain,SPACE national total covers State Administration including the Basque Country and Catalonia. Includes electronic monitoring and some outside drug treatment.,2025-01-31,59279,39905,19374,59226,39887,19339,,,,2024-12-31,48612139,49119882,Included,Eligible,0
+FI,Finland,SPACE note identifies 12 unknown and 5 stateless people inside the reported foreign count,2025-01-31,3282,2531,751,3187,2444,743,,,,2024-12-31,5600910,5632922,Included,Eligible,0
+FR,France,French source labels the overnight stock 1 February 2025,2025-01-31,81599,61585,19946,80669,60761,19908,,,,2024-12-31,68669303,68882600,"National custody total includes French Polynesia and New Caledonia, outside Eurostat FR resident geography","Stock matches the all-territory national count, outside the Eurostat FR resident geography",0
+GB,United Kingdom,,,,,,,,,,,,,,,Three components use mixed dates and Northern Ireland counts Irish nationals as domestic. No matched Eurostat resident citizenship breakdown.,Eurostat no longer reports 2024 citizenship counts for the three jurisdictions,
+GE,Georgia,,2025-01-31,8592,7570,1020,,,,,,,,,,Eurostat lacks matched 2025 resident citizenship counts,Prison citizenship counts unavailable,
+GR,Greece,,2025-01-31,11586,5581,6005,11484,5511,5973,,,,2024-12-31,10375764,10372335,Included,Eligible,0
+HR,Croatia,SPACE includes some electronic monitoring and juvenile educational custody,2024-12-31,4965,3885,1080,4965,3885,1080,,,,2024-12-31,3861203,3873577,Included,Eligible,0
+HU,Hungary,SPACE includes some electronic monitoring and outside psychiatric care,2025-01-31,19632,18927,704,18464,17706,758,,,,2024-12-31,9584337,9539226,Included,Eligible,0
+IE,Ireland,SPACE reports immigration detention and electronic monitoring,2025-01-31,5116,4250,868,5121,4274,847,,,,2024-12-31,5349525,5437760,Included,Eligible,0
+IS,Iceland,,2025-01-31,140,86,54,136,83,53,,,,2024-12-31,383533,389408,Included,Eligible,0
+IT,Italy,SPACE includes security detention and semi-liberty,2025-01-31,61916,42294,19622,63524,43171,20353,,,,2024-12-31,58970741,58942939,Included,Eligible,0
+LI,Liechtenstein,,2025-01-31,11,0,11,77,19,58,,,,2024-12-31,40015,40885,Local prison stock omits sentences served under transfer arrangements abroad,Reported stock cannot be reconciled to the local facility and transferred custody geography,0
+LT,Lithuania,,2024-12-31,4453,4284,169,4480,4315,165,,,,2024-12-31,2884013,2888868,Included,Eligible,0
+LU,Luxembourg,,2025-01-31,749,164,585,628,152,476,,,,2024-12-31,671745,681680,Included,Eligible,0
+LV,Latvia,Domestic prison category may include Latvian recognised non-citizens and the source supplies no separate prison count,2025-01-01,3505,3316,189,3505,3259,181,,,,2024-12-31,1706270,1694266,Included,Eligible,65
+MC,Monaco,Only 38 people in prison. Eurostat does not supply a separate resident stateless count.,2025-01-31,38,4,34,,,,,,,,38367,38423,Included,Prison citizenship counts unavailable,
+MD,Moldova,,2025-01-31,5844,5733,111,,,,,,,,,,Eurostat lacks matched 2025 resident citizenship counts,Prison citizenship counts unavailable,
+ME,Montenegro,,2025-01-31,1244,1047,197,1191,988,203,,,,2024-12-31,,,Eurostat lacks matched 2025 resident citizenship counts,Eurostat lacks matched 2024 resident citizenship counts,0
+MK,North Macedonia,,2025-01-31,2668,2508,160,2241,2113,114,,,,2024-12-31,,,Eurostat lacks matched 2025 resident citizenship counts,Eurostat lacks matched 2024 resident citizenship counts,14
+MT,Malta,SPACE includes some administrative immigration detention and outside treatment,2025-01-31,689,338,351,697,332,365,,,,2024-12-31,563443,574250,Included,Eligible,0
+NL,Netherlands,Adult prison system only. Excludes separate juvenile and forensic institutions and immigration detention. SPACE indicates some electronic monitoring with no count.,2025-01-31,9930,7458,2254,11948,9375,2573,,,,2024-12-31,17917309,18020024,Included,Eligible,0
+NO,Norway,,2025-01-31,3020,2200,820,3359,2433,920,,,,2024-01-01,5548522,5592767,Included,Eligible,6
+PL,Poland,,2024-12-31,69137,66592,2545,69850,67290,2560,,,,2024-12-31,36617536,36494072,Included,Eligible,0
+PT,Portugal,SPACE includes 165 people in administrative immigration detention in Table 2.1,2025-01-01,12360,10209,2151,12507,10341,2166,,,,2024-12-31,11204299,11387160,Included,Eligible,0
+RO,Romania,,2025-01-31,24543,24270,273,24606,24333,273,,,,2024-12-31,19066835,19042201,Included,Eligible,0
+RS,Serbia,,2025-01-31,11430,10915,515,11430,10915,515,,,,2024-12-31,,,Eurostat lacks matched 2025 resident citizenship counts,Eurostat lacks matched 2024 resident citizenship counts,0
+RU,Russia,,,,,,,,,,,,,,,Outside SPACE I 2025,Outside Eurostat prison table,
+SE,Sweden,,2024-10-01,11232,,,11235,8838,2397,,,,2024-10-01,10533369,10571552,SPACE has no citizenship split for people awaiting a final sentence,Eligible,0
+SI,Slovenia,,2025-01-31,1804,861,940,1806,936,870,,,,31 January per Eurostat metadata,2123949,2130850,Included,Eligible,0
+SK,Slovakia,,2025-01-31,8169,7793,376,8169,7793,376,,,,2024-12-31,5421682,5416434,Included,Eligible,0
+SM,San Marino,,2025-01-31,21,8,13,,,,,,,,,,Eurostat lacks matched 2025 resident citizenship counts,Prison citizenship counts unavailable,
+TR,Türkiye,SPACE includes some electronic monitoring and outside psychiatric care,2025-01-31,392456,377440,14988,383663,368617,15046,,,,2024-12-31,85364194,85657056,Included,Eligible,0
+UA,Ukraine,,2025-01-31,37119,36290,829,,,,,,,,,,SPACE covers pre-trial institutions only and lacks matched resident citizenship counts,Prison citizenship counts unavailable,
+XK,Kosovo,,,,,,,,,,,,,,,Outside SPACE I 2025,Prison citizenship counts unavailable,
